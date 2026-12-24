@@ -1,0 +1,17 @@
+/build/
+.godot/
+__pycache__/
+*.pyc
+*.tmp
+*.log
+*.save
+*.save.*
+*.exe
+*.pck
+*.zip
+.env*
+*.pem
+*.key
+export_credentials.cfg
+.DS_Store
+Thumbs.db

@@ -1,0 +1,126 @@
+GILTKNELL   /   THE LAST MINUTE
+Windows x64 preview   •   Single player and 2 local players   •   English
+
+Extract the entire ZIP before starting the EXE. Keep its PCK beside it.
+The manual and credits ship with the game. This preview is unsigned.
+Flashes, screen shake, fantasy violence, death and loss feature in the story.
+Camera shake and control hints can be switched off in Settings.
+
+START
+Begin story plays the opening movie. Enter advances a shot. Space skips a scene.
+Quick fight lets you pick a hero with Left and Right. Move down to Opponent
+and press Enter to cycle through opponents. Pick Enter the ring to start.
+Training offers all 19 fighters with refilling focus and health.
+Choose Training and press Enter to start at close range. B cycles between a
+still, guarding or sparring opponent. R resets. Tab swaps the fighters.
+F11 changes between windowed and full screen.
+
+FIGHT
+A and D move. W jumps. Use J for punch and K for kick.
+J J J ends in a smash. S + J breaks a guard. S + K sweeps.
+Follow the three keys at lower right to trigger your hero's personal combo.
+Tap the next key on contact. Stay close. Guarded strikes do not add a hit.
+A jab rocks the head back. Kicks push farther. J J J can launch a rival.
+After a knockdown, advance and time your next strike as the fighter gets up.
+Camera shake also controls hit vibration on supported controllers.
+I uses your extra attack. O activates your second ability.
+L spends 30 focus. U spends 100 for a finisher. Q calls a teammate.
+Hold Space to block or time it just before impact to parry. Shift dodges.
+Dodge heavy attacks. Watch the boss bar fill, then respond to its instruction.
+In the final fight, use the indicated defense and attack while the king is exposed.
+Esc pauses. Choose Move list for your current fighter or Controls for general help.
+
+TAVREN AND NYRIX
+Tavren stops his opponent with Still hour (L or B). Use Dune snare (I or LT)
+to pull them close. Backtrack (O or RT) returns to your position up to three
+seconds ago, restoring at most 45 lost health. Use it even while reeling.
+The Sand double finisher costs 100 focus. Combos are J K K and K J Space+K.
+Nyrix uses Gravity lift (L or B) to launch a rival for a follow-up hit.
+Rift kick (I or LT) teleports Nyrix into range for a flying kick.
+Orbit blades (O or RT) adds 7 damage to each of the next three unguarded
+normal strikes within 7 seconds. Powers, misses and blocks save the blades.
+Soul drain (K K J) steals up to 15 focus. Starfall is J K Space+J.
+Voidfall (U or Y) costs 100 focus and slams a rival into the floor.
+Try Orbit blades, Gravity lift, Rift kick, then K K J at close range.
+
+FOUR NEW FIGHTERS
+In Training, press Left from Nyrix to reach Cadence, Rielle, Calder and Briar.
+Each is also available immediately in Quick fight and 2 Players.
+
+Briar     K J K   /   K K Space+K
+Mirror seal (L) and Double bluff lock the rival's skill and finisher for 2.4s.
+Phantom knives (I) consume a seal to recover up to 18 focus. Decoy (O) leaves
+an illusion while you slip back. Hall of mirrors (U) seals for 4s.
+
+Calder    J J K   /   K J Space+J
+Lava geyser (L), Fault line (J J K) and Magma lift (K J Space+J) launch a
+rival and burn them for 3s. Lava pool (I) scorches the ground under a hit
+for 3.6s. Jump or move away to escape. Molten fists (O) gives punches +6
+damage and a burn for 4s. Use Caldera (U) on a burning rival for +12 damage.
+
+Rielle    J K J   /   J J Space+K
+Dawn wings (O) lets you fly for up to 2.6s. Ascend above a low strike, then
+fire Sky bow (L) or close in with Comet dive (I). Meteor shower (U) calls
+down a volley of falling stars. Cast any of these three from the air for
+12 extra damage. Sky dance launches you into the air after the last hit.
+
+Cadence   K J J   /   J K Space+J
+Tag shot (L) and Graffiti add two paint marks. Wet paint (O) makes normal
+strikes add a mark for 5s. Color bomb (I) and Masterpiece (U) detonate up to
+three marks for 10 extra damage each. Paint dries after 7s without a new mark.
+
+MORE MOVES
+Hold guard and tap one attack. Release guard for ordinary attacks.
+Uppercut       Space + J   /   RB + X   /   P2 Enter + 1   Launch a rival.
+Push kick      Space + K   /   RB + A   /   P2 Enter + 2   Create space.
+Clinch knee    Space + L   /   RB + B   /   P2 Enter + 3   Break a close guard.
+Hammerfist     Jump, then J / X / P2 1. Use it while airborne to dive in.
+
+Every fighter has a second combo. Find it in Training or Pause > Move list.
+Land the first two hits normally. Hold guard for the last punch or kick.
+The last hit gains 8 damage and 20 bonus focus, up to a total of 100 focus.
+
+GAMEPAD
+Use the left stick or D-pad for menus. A confirms, B goes back. Menu pauses.
+In films, A advances dialogue and X skips the scene.
+X punches, A kicks, B uses your special and Y uses the finisher. LT and RT
+activate the two extra moves, as do clicks on the left and right sticks.
+RB guards. LB dodges. Press up on the stick or D-pad to jump. Hold down
+for a sweep or smash. View calls an ally. In Training, pause to reset,
+swap sides or change the opponent's behavior.
+Prompts use Xbox button names. Hardware coverage is unverified.
+
+2 PLAYERS   /   LOCAL VERSUS
+Choose 2 Players from the title. Up and Down select a row. Left and Right
+change fighters, arena, controls or number of rounds. All 19 fighters are
+available. Best of three gives the match to the first player to win twice.
+Both players start with 300 health and 35 focus. Story upgrades do not
+affect damage. Pause to see either move list or change fighters.
+
+Two controllers use separate sides. One controller defaults to P1 with the
+normal keyboard controls for P2. To swap, change Inputs before the match.
+With a shared keyboard, P1 uses WASD and the regular keys above.
+P2 uses the arrows to move, jump and crouch. The top number row or number
+pad controls attacks. 1 punches, 2 kicks, 3 uses the special, 4 finishes,
+5 and 6 use extra abilities. Enter guards and Backspace dodges.
+If a controller disconnects, reconnect it while paused and check assignments
+before resuming. To select different devices choose Change fighters.
+This mode plays on one PC. No internet connection is required.
+
+CAMPAIGN
+Win two rounds per match by default. Single round is available in Settings.
+Every wave contains three matches. Each mission includes three exploration
+districts followed by three boss phases. You can change difficulty when paused.
+Move with WASD or the stick. Hold Space or RB to sprint. E or A interacts.
+Avoid red circles. Follow the indicated order when a lock has a sequence.
+A cyan marker offers an optional duel. Explore the edges for a purple lost name.
+Collect 15 different lost names to open a third choice after the last battle.
+A hidden ferry crew can join in Chapter 13. Win their optional duel.
+Use brass in the Armory to upgrade gear. Fighter levels unlock armor colors.
+Left and Right change chapters in Mission select. Replays save separately.
+
+AUTOSAVE
+The game saves between rounds and districts. An unfinished round or district
+starts over when you resume. Quick fights do not advance the story.
+Saves are local to the Windows profile, under Godot's app_userdata folder.
+The private edition and the original-character edition have separate saves.

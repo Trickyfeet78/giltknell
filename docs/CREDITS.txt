@@ -1,0 +1,26 @@
+Giltknell • The Last Minute
+Original fantasy campaign prototype. Produced with AI assistance for game
+design, writing, programming, procedural art and music. Combat and film
+sequences render in the engine. There is no network or runtime AI service.
+Offline speech is synthetic, rendered with Kokoro-82M, the Kokoro ONNX
+conversion and kokoro-onnx. The voice model does not ship with this game.
+https://huggingface.co/hexgrad/Kokoro-82M
+https://github.com/thewh1teagle/kokoro-onnx
+
+Godot Engine 4.5.1
+Copyright (c) 2014-present Godot Engine contributors.
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+https://godotengine.org/license
+See Godot-LICENSE.txt and Godot-COPYRIGHT.txt for licensing and notices.
+The interface uses fonts already present on the computer.
+
+
+The Calder, Tavren and Nyrix costumes are modeled from supplied character portraits.
+Procedural meshes are built with rivals.py, quartet.py, tavren.py, nyrix.py
+and calder.py.
+The two faces and other fighter geometry use the CC0 MakeHuman hm08 base mesh,
+joint and weight data, and macrodetail targets, adapted for this project.
+Contributors include Data Collection AB, Joel Palmius, Jonas Hauquier and
+Manuel Bastioni.
+https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md
+https://creativecommons.org/publicdomain/zero/1.0/

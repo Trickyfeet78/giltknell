@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.bin binary
+*.ogg binary
+*.glb binary
+*.mp4 binary
+*.png binary
+*.jpg binary
+docs/licenses/** -text -diff
